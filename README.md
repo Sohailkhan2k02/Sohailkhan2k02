@@ -5,7 +5,6 @@
 </h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sohailkhan2k02&label=Profile+Views&color=00b4d8&style=for-the-badge" alt="Profile Views" />
   <a href="https://www.linkedin.com/in/sohail-khan-b445a2225/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
